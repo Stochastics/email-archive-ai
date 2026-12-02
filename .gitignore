@@ -1,0 +1,9 @@
+*
+!.gitignore
+!taxonomy.json
+!README.md
+!requirements.txt
+!email_archive/
+!email_archive/*.py
+!tests/
+!tests/test_*.py

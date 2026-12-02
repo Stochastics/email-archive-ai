@@ -1,0 +1,54 @@
+{
+  "status": "proposed taxonomy; no messages exported or classified",
+  "storage": "provisional local-first scaffold",
+  "categories": {
+    "personal-family": "Personal conversations, family, and friends",
+    "work-contracts": "Work correspondence, contracts, and client records",
+    "school-research-teaching": "School, teaching, and research projects",
+    "finance-tax-insurance": "Banking, payments, taxes, and insurance records",
+    "home-property": "Home ownership, property, utilities, and repairs",
+    "health": "Health correspondence and records",
+    "jobs-recruiting": "Job applications, recruiters, and interviews",
+    "technology-cloud": "Technical services, cloud accounts, and projects",
+    "trading-investing": "Investment accounts, trades, and research",
+    "purchases-travel": "Orders, receipts, warranties, and travel",
+    "music-interests": "Music, piano, and other interests",
+    "accounts-security": "Account access and security notifications",
+    "newsletters-promotions": "Newsletters and marketing",
+    "automated-notifications": "Routine system and service notifications",
+    "uncategorized": "Needs category review"
+  },
+  "classification_fields": [
+    "primary_category",
+    "tags",
+    "disposition",
+    "confidence",
+    "reason",
+    "model",
+    "prompt_version"
+  ],
+  "dispositions": [
+    "keep",
+    "review",
+    "junk_candidate"
+  ],
+  "layout": {
+    "originals": "Canonical complete .eml messages, including MIME attachments; grouped by year and month",
+    "attachments": "Extracted attachment copies linked to original message IDs",
+    "categories": "Rebuildable browse views referencing canonical originals",
+    "database": "Planned local message metadata, full-text index, and semantic index",
+    "manifests": "Message IDs, file checksums, export coverage, and processing checkpoints",
+    "review": "Rebuildable review queues; junk candidates remain preserved until reviewed",
+    "exports": "Portable exports and reports; not an independent backup"
+  },
+  "planned_workflow": [
+    "inventory all messages including Sent, Drafts, Spam and Trash",
+    "export originals and verify attachments and coverage",
+    "classify every message with thread context where needed",
+    "review categories and junk candidates",
+    "build keyword and semantic search",
+    "verify restore from a separate backup",
+    "reconcile new mail and prepare an exact Gmail cleanup manifest"
+  ],
+  "gmail_changes_performed": false
+}
